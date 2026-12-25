@@ -47,13 +47,14 @@ https://kacom.online/calendar/holidays-extra.ics
 
 ## 🎊 包含的节日
 
-覆盖 **2026–2100 年**，共 1950 条，每年 26 个节日：
+覆盖 **2026–2100 年**，共 3525 条，每年 47 个节日：
 
 | 类别 | 节日 |
 | --- | --- |
-| 国内民俗 | 腊八节、小年、元宵节、龙抬头、寒食节、七夕节、中元节、重阳节、冬至 |
-| 国内纪念日 | 妇女节、青年节、儿童节、教师节、建党节、建军节 |
-| 西方节日 | 情人节、愚人节、母亲节、父亲节、耶稣受难日、复活节、万圣节前夜、万圣节、感恩节、平安夜、圣诞节 |
+| 国内民俗 | 腊八节、北小年、南小年、元宵节、龙抬头、寒食节、七夕节、中元节、重阳节、冬至 |
+| 三伏与数九 | 初伏、中伏、末伏、出伏、一九、二九、三九、四九、五九、六九、七九、八九、九九 |
+| 国内纪念日 | 人民警察节、妇女节、植树节、青年节、护士节、儿童节、建党节、建军节、医师节、教师节、农民丰收节、记者节 |
+| 西方节日 | 情人节、白色情人节、愚人节、母亲节、父亲节、耶稣受难日、复活节、万圣节前夜、万圣节、感恩节、平安夜、圣诞节 |
 
 所有日期均为全天事件，无提醒打扰。农历节日、母亲节/父亲节/感恩节（按星期推算）、复活节（按西方教会历法推算）等浮动日期均已逐年算好。
 
@@ -70,4 +71,4 @@ https://kacom.online/calendar/holidays-extra.ics
 
 ## 🙏 数据来源
 
-农历与节气数据基于 [6tail/lunar-javascript](https://github.com/6tail/lunar-javascript)，经 [uclort/calendar](https://github.com/uclort/calendar) 的 ICS 生成工具整理筛选；复活节日期按西方教会 computus 算法计算。
+农历与节气数据基于 [6tail/lunar-javascript](https://github.com/6tail/lunar-javascript)，经 [uclort/calendar](https://github.com/uclort/calendar) 的 ICS 生成工具整理筛选；复活节日期按西方教会 computus 算法计算；节日清单参考了 [willsat/fixcalendar](https://willsat.github.io/fixcalendar/cn.ics) 的补充日历。
